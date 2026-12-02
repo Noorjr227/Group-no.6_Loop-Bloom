@@ -1,0 +1,434 @@
+    <title>Loop & Bloom | Our Collection</title>
+<style>
+
+h1, h2, h3 {
+    color: purple;
+    text-align: center;
+    font-family: Georgia, serif;
+}
+
+body {
+    background-color: lavender;
+    text-align: center;
+}
+header {
+    background-color: #9b72b0;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-bottom: 20px;
+}
+
+header img {
+    width: 120px;
+    border-radius: 12px;
+}
+
+header h1 {
+    color: white;
+    font-size: 34px;
+    margin: 10px;
+}
+
+header a {
+    color: white;
+    display: inline-block;
+    margin: 10px 15px;
+    text-decoration: none;
+    font-size: 17px;
+}
+
+header a:hover {
+    color: #f6d8ed;
+}
+
+footer {
+    background-color: #9b72b0;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+footer p {
+    color: white;
+    width: 100%;
+    font-size: 15px;
+    margin: 5px auto;
+}
+p {
+    
+    font-size: 18px;
+    width: 50%;
+    margin: 15px auto;
+    line-height: 1.7;
+}
+
+img {
+    display: block;
+    margin: auto;
+}
+
+.gallery {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    width: 85%;
+    max-width: 1000px;
+    margin: 25px auto;
+    box-sizing: border-box;
+
+}
+
+.gallery img {
+    width: 250px;
+    height: auto;
+    display: block;
+    margin: 0;
+    border-radius: 0;
+}
+
+a {
+    color: purple;
+    margin: 10px;
+    text-decoration: none;
+}
+
+a:hover {
+    color: deeppink;
+}
+
+table {
+    margin: auto;
+    border-collapse: collapse;
+    width: 70%;
+}
+
+th, td {
+    border: 1px solid purple;
+    padding: 10px;
+}
+
+th {
+    background-color: #d8c5f2;
+}
+
+hr {
+    border: none;
+    height: 2px;
+    background-color: #9b72b0;
+    width: 70%;
+    margin: 25px auto;
+}
+
+</style>
+
+
+
+
+
+<title>Loop & Bloom | Home</title><style>
+
+h1, h2, h3 {
+    color: purple;
+    text-align: center;
+    font-family: Georgia, serif;
+}
+
+body {
+    background-color: lavender;
+    text-align: center;
+}
+header {
+    background-color: #9b72b0;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-bottom: 20px;
+}
+
+header img {
+    width: 120px;
+    border-radius: 12px;
+}
+
+header h1 {
+    color: white;
+    font-size: 34px;
+    margin: 10px;
+}
+
+header a {
+    color: white;
+    display: inline-block;
+    margin: 10px 15px;
+    text-decoration: none;
+    font-size: 17px;
+}
+
+header a:hover {
+    color: #f6d8ed;
+}
+
+footer {
+    background-color: #9b72b0;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+footer p {
+    color: white;
+    width: 100%;
+    font-size: 15px;
+    margin: 5px auto;
+}
+p {
+    font-size: 18px;
+    width: 50%;
+    margin: 15px auto;
+    line-height: 1.7;
+}
+img {
+    display: block;
+    margin: auto;
+}
+
+a {
+    color: purple;
+    margin: 10px;
+    text-decoration: none;
+}
+
+a:hover {
+    color: deeppink;
+}
+
+ul {
+    display: inline-block;
+    text-align: left;
+}
+
+hr {
+    border: none;
+    height: 2px;
+    background-color: #9b72b0;
+    width: 70%;
+    margin: 25px auto;
+}
+
+</style>
+
+
+
+
+ <title>Loop & Bloom | Contact</title><style>
+
+h1, h2, h3 {
+    color: purple;
+    text-align: center;
+    font-family: Georgia, serif;
+}
+
+body {
+    background-color: lavender;
+    text-align: center;
+}
+header {
+    background-color: #9b72b0;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-bottom: 20px;
+}
+
+header img {
+    width: 120px;
+    border-radius: 12px;
+}
+
+header h1 {
+    color: white;
+    font-size: 34px;
+    margin: 10px;
+}
+
+header a {
+    color: white;
+    display: inline-block;
+    margin: 10px 15px;
+    text-decoration: none;
+    font-size: 17px;
+}
+
+header a:hover {
+    color: #f6d8ed;
+}
+
+footer {
+    background-color: #9b72b0;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+footer p {
+    color: white;
+    width: 100%;
+    font-size: 15px;
+    margin: 5px auto;
+}
+p {
+   
+    font-size: 18px;
+    width: 50%;
+    margin: 15px auto;
+    line-height: 1.7;
+}
+
+
+img {
+    display: block;
+    margin: auto;
+}
+
+a {
+    color: purple;
+    margin: 10px;
+    text-decoration: none;
+}
+
+a:hover {
+    color: deeppink;
+}
+
+input, textarea {
+    padding: 10px;
+    margin: 8px;
+    border: 1px solid purple;
+    border-radius: 5px;
+}
+
+button {
+    background-color: purple;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: deeppink;
+}
+
+hr {
+    border:none;
+    height: 2px;
+    background-color: #9b72b0;
+    width: 70%;
+    margin: 25px auto;
+}
+
+</style>
+
+
+
+
+ <title>Loop & Bloom | About Us</title>
+<style>
+
+h1, h2, h3 {
+    color: purple;
+    text-align: center;
+    font-family: Georgia, serif;
+}
+
+body {
+    background-color: lavender;
+    text-align: center;
+}
+p {
+    
+    font-size: 18px;
+    width: 50%;
+    margin: 15px auto;
+    line-height: 1.7;
+}
+header {
+    background-color: #9b72b0;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-bottom: 20px;
+}
+
+header img {
+    width: 120px;
+    border-radius: 12px;
+}
+
+header h1 {
+    color: white;
+    font-size: 34px;
+    margin: 10px;
+}
+
+header a {
+    color: white;
+    display: inline-block;
+    margin: 10px 15px;
+    text-decoration: none;
+    font-size: 17px;
+}
+
+header a:hover {
+    color: #f6d8ed;
+}
+
+footer {
+    background-color: #9b72b0;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+footer p {
+    color: white;
+    width: 100%;
+    font-size: 15px;
+    margin: 5px auto;
+}
+img {
+    display: block;
+    margin: auto;
+}
+
+a {
+    color: purple;
+    margin: 10px;
+    text-decoration: none;
+}
+
+a:hover {
+    color: deeppink;
+}
+
+ul {
+    display: inline-block;
+    text-align: left;
+}
+
+hr {
+    border: none;
+    height: 2px;
+    background-color: #9b72b0;
+    width: 70%;
+    margin: 25px auto;
+}
+
+</style>
